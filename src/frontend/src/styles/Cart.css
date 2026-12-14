@@ -1,0 +1,53 @@
+.cart {
+    height: calc(100dvh - 60px);
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: auto;
+}
+
+.cart .cart-items-container {
+    overflow: auto;
+    height: calc(100dvh - 120px);
+}
+
+.cart .final-price-block {
+    color: white;
+
+    background-color: rgba(8, 8, 8);
+
+    width: 60%;
+    height: 80px;
+
+    margin: auto 0 0px 0;
+
+    display: flex;
+    flex-direction: row;
+
+    margin: auto auto 0px auto;
+
+    border-radius: 2%;
+}
+
+.cart .final-price-block h1 {
+    width: 50%;
+    margin: auto auto auto 10px;
+}
+
+.cart .final-price-block #checkout {
+    width: 10%;
+    height: 70%;
+
+    background-color: rgb(27, 233, 181);
+
+    border-radius: 6%;
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    margin: auto 30px auto auto;
+}

@@ -1,0 +1,405 @@
+.make-an-order-page {
+    width: 100%;
+    max-width: 1100px;
+    min-height: calc(100dvh - 60px);
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 32px;
+    align-items: start;
+
+    margin: 0 auto;
+    padding: 32px 16px;
+    box-sizing: border-box;
+
+    background-color: transparent;
+    color: rgb(240, 240, 240);
+}
+
+.make-an-order-page .payment-information-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.make-an-order-page .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    padding: 24px;
+    box-sizing: border-box;
+
+    background-color: rgb(16, 16, 16);
+    border: 1px solid rgb(40, 40, 40);
+    border-radius: 16px;
+}
+
+.make-an-order-page .title {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.make-an-order-page .step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    color: rgb(8, 8, 8);
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.make-an-order-page .title-text h2 {
+    margin: 4px 0 6px 0;
+
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .title-text p {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 1.5;
+    color: rgb(140, 140, 140);
+}
+
+.make-an-order-page .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.make-an-order-page .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.make-an-order-page .order-field {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    height: 50px;
+    padding: 0 16px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(50, 50, 50);
+    border-radius: 12px;
+    background-color: rgb(24, 24, 24);
+    color: rgb(140, 140, 140);
+
+    transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.make-an-order-page .order-field:hover {
+    border-color: rgb(80, 80, 80);
+}
+
+.make-an-order-page .order-field:focus-within {
+    border-color: rgb(255, 255, 255);
+    background-color: rgb(28, 28, 28);
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .order-field svg {
+    flex-shrink: 0;
+}
+
+.make-an-order-page .order-field input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: rgb(240, 240, 240);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.make-an-order-page .order-field input::placeholder {
+    color: rgb(110, 110, 110);
+    font-weight: 500;
+}
+
+.make-an-order-page .order-field input:-webkit-autofill {
+    -webkit-text-fill-color: rgb(240, 240, 240);
+    box-shadow: 0 0 0 100px rgb(24, 24, 24) inset;
+}
+
+.make-an-order-page .phone-prefix {
+    padding-right: 10px;
+
+    border-right: 1px solid rgb(60, 60, 60);
+
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(240, 240, 240);
+}
+
+.make-an-order-page .delivery-type-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.make-an-order-page .delivery-option {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    row-gap: 2px;
+    align-items: center;
+
+    padding: 16px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(50, 50, 50);
+    border-radius: 12px;
+    background-color: rgb(24, 24, 24);
+    color: rgb(170, 170, 170);
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.make-an-order-page .delivery-option svg {
+    grid-row: 1 / span 2;
+}
+
+.make-an-order-page .delivery-option .option-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(240, 240, 240);
+}
+
+.make-an-order-page .delivery-option .option-hint {
+    font-size: 13px;
+    color: rgb(140, 140, 140);
+}
+
+.make-an-order-page .delivery-option:hover {
+    border-color: rgb(110, 110, 110);
+    background-color: rgb(30, 30, 30);
+}
+
+.make-an-order-page .delivery-option.selected {
+    border-color: rgb(255, 255, 255);
+    background-color: rgb(34, 34, 34);
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.make-an-order-page .payment-method {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    width: 100%;
+    height: 60px;
+    padding: 0 16px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(50, 50, 50);
+    border-radius: 12px;
+    background-color: rgb(24, 24, 24);
+    color: rgb(240, 240, 240);
+
+    font-size: 17px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+
+    transition: border-color 0.2s, background-color 0.2s, transform 0.1s;
+}
+
+.make-an-order-page .payment-method:hover:not(:disabled) {
+    border-color: rgb(255, 255, 255);
+    background-color: rgb(34, 34, 34);
+}
+
+.make-an-order-page .payment-method:active:not(:disabled) {
+    transform: scale(0.99);
+}
+
+.make-an-order-page .payment-method:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.make-an-order-page .method-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 36px;
+    height: 36px;
+
+    border-radius: 10px;
+    background-color: rgb(40, 40, 40);
+}
+
+.make-an-order-page .method-label {
+    flex: 1;
+}
+
+.make-an-order-page .method-arrow {
+    color: rgb(110, 110, 110);
+    transition: transform 0.2s, color 0.2s;
+}
+
+.make-an-order-page .payment-method:hover:not(:disabled) .method-arrow {
+    color: rgb(255, 255, 255);
+    transform: translateX(3px);
+}
+
+.make-an-order-page .order-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 14px;
+
+    border: 1px solid rgb(120, 50, 50);
+    border-radius: 10px;
+    background-color: rgb(50, 20, 20);
+    color: rgb(255, 160, 160);
+
+    font-size: 14px;
+}
+
+.make-an-order-page .order-error svg {
+    flex-shrink: 0;
+}
+
+.make-an-order-page .cart-items-list {
+    position: sticky;
+    top: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    padding: 24px;
+    box-sizing: border-box;
+
+    background-color: rgb(16, 16, 16);
+    border: 1px solid rgb(40, 40, 40);
+    border-radius: 16px;
+}
+
+.make-an-order-page .cart-items-list h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0;
+
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .cart-container {
+    max-height: 380px;
+    overflow: auto;
+
+    padding: 8px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(30, 30, 30);
+    border-radius: 12px;
+    background-color: rgb(8, 8, 8);
+}
+
+.make-an-order-page .empty-cart {
+    margin: 0;
+    padding: 24px 0;
+
+    text-align: center;
+    font-size: 14px;
+    color: rgb(140, 140, 140);
+}
+
+.make-an-order-page .summary-block {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid rgb(40, 40, 40);
+}
+
+.make-an-order-page .subtotal-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.make-an-order-page .subtotal-layout .label {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .subtotal-layout .label small {
+    font-size: 13px;
+    font-weight: 400;
+    color: rgb(140, 140, 140);
+}
+
+.make-an-order-page .subtotal-layout .amount {
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+
+.make-an-order-page .secure-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    font-size: 13px;
+    color: rgb(140, 140, 140);
+}
+
+@media (max-width: 900px) {
+    .make-an-order-page {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .make-an-order-page .cart-items-list {
+        position: static;
+        order: -1;
+    }
+}

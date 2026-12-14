@@ -1,0 +1,10 @@
+.orders-history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    height: calc(100dvh - 60px);
+
+    overflow: auto;
+}

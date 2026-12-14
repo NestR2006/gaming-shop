@@ -1,0 +1,277 @@
+.auth-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 32px 16px;
+    box-sizing: border-box;
+
+    background-color: rgb(8, 8, 8);
+    background-image: radial-gradient(circle at 50% 0%, rgb(34, 34, 34) 0%, rgba(8, 8, 8, 0) 60%);
+    color: rgb(240, 240, 240);
+}
+
+.form-layout {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 40px 36px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(40, 40, 40);
+    border-radius: 16px;
+    background-color: rgb(16, 16, 16);
+    box-shadow: 0px 0px 40px rgba(255, 255, 255, 0.04);
+
+    animation: auth-pop-up 0.5s ease forwards;
+}
+
+.form-layout.wide {
+    max-width: 520px;
+}
+
+@keyframes auth-pop-up {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-layout .title {
+    margin: 0;
+
+    font-size: 28px;
+    text-align: center;
+}
+
+.form-layout .subtitle {
+    margin: 8px 0 28px 0;
+
+    text-align: center;
+    font-size: 14px;
+    color: rgb(140, 140, 140);
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.sub-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-bottom: 6px;
+}
+
+.sub-layout h4 {
+    margin: 0 0 2px 0;
+
+    font-size: 13px;
+    font-weight: 600;
+    color: rgb(140, 140, 140);
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.input-field {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    height: 70px;
+    padding: 10px 10px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(50, 50, 50);
+    border-radius: 10px;
+    background-color: rgb(24, 24, 24);
+    color: rgb(140, 140, 140);
+
+    transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.input-field:hover {
+    border-color: rgb(80, 80, 80);
+}
+
+.input-field:focus-within {
+    border-color: rgb(255, 255, 255);
+    background-color: rgb(28, 28, 28);
+    color: rgb(255, 255, 255);
+}
+
+.input-field svg {
+    flex-shrink: 0;
+}
+
+.input-field input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: rgb(240, 240, 240);
+    font-size: 15px;
+}
+
+.input-field input::placeholder {
+    color: rgb(110, 110, 110);
+}
+
+.input-field input:-webkit-autofill {
+    -webkit-text-fill-color: rgb(240, 240, 240);
+    box-shadow: 0 0 0 100px rgb(24, 24, 24) inset;
+}
+
+.toggle-password {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 4px;
+    border: none;
+    border-radius: 6px;
+
+    background: transparent;
+    color: rgb(140, 140, 140);
+    cursor: pointer;
+
+    transition: color 0.2s;
+}
+
+.toggle-password:hover {
+    color: rgb(255, 255, 255);
+}
+
+.form-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 14px;
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+.form-message svg {
+    flex-shrink: 0;
+}
+
+.form-message.error {
+    background-color: rgb(50, 20, 20);
+    border: 1px solid rgb(120, 50, 50);
+    color: rgb(255, 160, 160);
+}
+
+.form-message.success {
+    background-color: rgb(16, 46, 28);
+    border: 1px solid rgb(40, 110, 70);
+    color: rgb(140, 225, 170);
+}
+
+.submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 46px;
+    margin-top: 6px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: rgb(255, 255, 255);
+    color: rgb(8, 8, 8);
+
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: background-color 0.2s, transform 0.1s, opacity 0.2s;
+}
+
+.submit:hover:not(:disabled) {
+    background-color: rgb(220, 220, 220);
+}
+
+.submit:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    margin-top: 6px;
+
+    font-size: 14px;
+    color: rgb(140, 140, 140);
+}
+
+.layout p {
+    margin: 0;
+}
+
+.link {
+    padding: 0;
+    border: none;
+
+    background: transparent;
+    color: rgb(255, 255, 255);
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.3);
+    text-underline-offset: 3px;
+
+    transition: text-decoration-color 0.2s;
+}
+
+.link:hover {
+    text-decoration-color: rgb(255, 255, 255);
+}
+
+.spin {
+    animation: auth-spin 1s linear infinite;
+}
+
+@keyframes auth-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

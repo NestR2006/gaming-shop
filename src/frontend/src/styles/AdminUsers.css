@@ -1,0 +1,167 @@
+.admin-section {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    margin-bottom: 24px;
+}
+
+.section-title {
+    margin: 0;
+    font-size: 28px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    height: 40px;
+    min-width: 280px;
+    padding: 0 14px;
+    box-sizing: border-box;
+
+    border: 1px solid rgb(60, 60, 60);
+    border-radius: 10px;
+    background-color: rgb(24, 24, 24);
+    color: rgb(140, 140, 140);
+}
+
+.search-box:focus-within {
+    border-color: rgb(255, 255, 255);
+}
+
+.search-box input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: rgb(240, 240, 240);
+    font-size: 14px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+
+    border: 1px solid rgb(40, 40, 40);
+    border-radius: 12px;
+    background-color: rgb(16, 16, 16);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.admin-table th {
+    text-align: left;
+    font-weight: 600;
+    color: rgb(140, 140, 140);
+
+    padding: 14px 16px;
+    border-bottom: 1px solid rgb(40, 40, 40);
+}
+
+.admin-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid rgb(28, 28, 28);
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-table tbody tr:hover {
+    background-color: rgb(22, 22, 22);
+}
+
+.admin-table .actions-col {
+    width: 100px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.strong {
+    font-weight: 600;
+}
+
+.muted {
+    color: rgb(140, 140, 140);
+}
+
+.empty {
+    padding: 32px 16px;
+    text-align: center;
+    color: rgb(140, 140, 140);
+}
+
+.role {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-delivered {
+    background-color: rgb(18, 62, 36);
+    color: rgb(130, 220, 160);
+}
+
+.status-cancelled {
+    background-color: rgb(70, 24, 24);
+    color: rgb(255, 150, 150);
+}
+
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid rgb(60, 60, 60);
+    border-radius: 8px;
+
+    background-color: transparent;
+    color: rgb(220, 220, 220);
+    cursor: pointer;
+
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.icon-btn:hover {
+    background-color: rgb(40, 40, 40);
+}
+
+.icon-btn.danger:hover {
+    background-color: rgb(70, 24, 24);
+    border-color: rgb(160, 60, 60);
+    color: rgb(255, 150, 150);
+}
+
+@media (max-width: 800px) {
+    .search-box {
+        min-width: 0;
+        width: 100%;
+    }
+}

@@ -1,0 +1,34 @@
+.container {
+    width: 100%;
+    height: calc(100dvh - 60px);
+
+    display: flex;
+    flex-direction: row;
+
+    background-color: black;
+}
+
+.items-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+
+    padding: 20px;
+
+    width: 70%;
+    height: calc(100dvh - 90px);
+
+    box-sizing: border-box;
+
+    overflow: auto;
+
+    scroll-behavior: smooth;
+
+    background-color: transparent;
+}
+
+
+
+.items-container::-webkit-scrollbar {
+    display: none;
+}

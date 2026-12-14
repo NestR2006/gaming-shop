@@ -1,0 +1,41 @@
+.order-cart-item {
+    display: flex;
+    flex-direction: row;
+
+    gap: 10px;
+
+    background-color: transparent;
+
+    color: white;
+
+    width: 100%;
+    height: 100px;
+
+    background-color: rgb(8, 8, 8);
+
+    overflow: hidden;
+
+    margin-bottom: 10px;
+}
+
+.order-cart-item img {
+    width: 25%;
+    height: auto;
+
+    margin: auto 0 auto 0;
+}
+
+.order-cart-item .item-info-layout {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+}
+
+.order-cart-item .price-and-quantity-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    width: 90%;
+}
