@@ -1,10 +1,10 @@
 ## Inštalácia a spustenie
 
-1. **Naklonujte repozitár z GitLabu:**
+1. **Naklonujte repozitár:**
 
 ```bash
-git clone https://git.kpi.fei.tuke.sk/python/2026/roman-nesterovych.git
-cd roman-nesterovych
+git clone https://github.com/NestR2006/gaming-shop.git
+cd gaming-shop
 ```
 
 2. **Vytvorte virtuálne prostredie:**
@@ -75,7 +75,7 @@ Pred spustením testov sa uistite, že:
 
 3.MongoDB databáza je dostupná a konfiguračný súbor .env obsahuje správne údaje na pripojenie.
 
-Dôležité: Testy je potrebné spúšťať z koreňového adresára projektu (roman-nesterovych), aby Python správne našiel všetky moduly a konfiguráciu projektu.
+Dôležité: Testy je potrebné spúšťať z koreňového adresára projektu (gaming-shop), aby Python správne našiel všetky moduly a konfiguráciu projektu.
 
 Spustenie všetkých testov:
 
